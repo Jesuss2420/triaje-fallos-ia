@@ -1,0 +1,25 @@
+{
+  "name": "triaje-fallos-ia",
+  "version": "1.0.0",
+  "description": "Triaje automático de fallos de pruebas con n8n y un LLM, con salvaguardas y banco de evaluación.",
+  "scripts": {
+    "start": "node --import tsx src/servidor.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "evaluar": "node --import tsx evaluacion/evaluar.ts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "author": "Jesús Vázquez Okomo",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}

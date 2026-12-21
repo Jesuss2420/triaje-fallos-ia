@@ -1,0 +1,11 @@
+[
+  {
+    "id": "githubToken",
+    "name": "GitHub (token)",
+    "type": "httpHeaderAuth",
+    "data": {
+      "name": "Authorization",
+      "value": "Bearer PON_AQUI_TU_TOKEN_DE_GITHUB"
+    }
+  }
+]

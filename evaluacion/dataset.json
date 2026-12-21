@@ -1,0 +1,549 @@
+{
+  "descripcion": "Conjunto sintético de 32 fallos de pruebas, creado para este proyecto y etiquetado a mano (categoría y prioridad esperadas). Incluye casos ambiguos marcados en 'nota'.",
+  "casos": [
+    {
+      "esperado": {
+        "categoria": "defecto_producto",
+        "prioridad": "alta"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F01",
+        "prueba": "Compra completa › confirmar el pedido",
+        "archivo": "tests/e2e/compra.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: expect(locator).toHaveText(expected) failed\nLocator: locator('#total')\nExpected: \"26,70 €\"\nReceived: \"17,80 €\"",
+        "reintentos": 0,
+        "duracionMs": 3000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "defecto_producto",
+        "prioridad": "alta"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F02",
+        "prueba": "API de carrito y pedidos › crear un pedido descuenta stock",
+        "archivo": "tests/api/tienda.api.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: expect(received).toBe(expected)\nExpected: 201\nReceived: 500",
+        "reintentos": 0,
+        "duracionMs": 120
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "defecto_producto",
+        "prioridad": "alta"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F03",
+        "prueba": "Inicio de sesión › un cliente entra y llega al catálogo",
+        "archivo": "tests/e2e/login.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: expect(page).toHaveURL(expected) failed\nExpected pattern: /\\/catalogo$/\nReceived string: \"http://localhost:4321/login\"\nCall log: waiting for navigation",
+        "reintentos": 0,
+        "duracionMs": 3000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "defecto_producto",
+        "prioridad": "media"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F04",
+        "prueba": "Catálogo › la búsqueda no distingue mayúsculas",
+        "archivo": "tests/api/catalogo.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: expect(received).toEqual(expected)\n- Expected  - 1\n+ Received  + 0\n  Array [\n-   \"Taza de cerámica\",\n  ]",
+        "reintentos": 0,
+        "duracionMs": 90
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "defecto_producto",
+        "prioridad": "alta"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F05",
+        "prueba": "API › el carrito rechaza cantidades por encima del stock",
+        "archivo": "tests/api/tienda.api.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: expect(received).toBe(expected)\nExpected: 422\nReceived: 201",
+        "reintentos": 0,
+        "duracionMs": 80
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "defecto_producto",
+        "prioridad": "media"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F06",
+        "prueba": "Perfil › el nombre se muestra en la cabecera",
+        "archivo": "tests/e2e/perfil.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: expect(locator).toHaveText(expected) failed\nLocator: getByRole('banner').getByText('Cliente Demo')\nExpected: \"Cliente Demo\"\nReceived: \"undefined\"",
+        "reintentos": 0,
+        "duracionMs": 3000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "defecto_producto",
+        "prioridad": "media"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F07",
+        "prueba": "Accesibilidad › catálogo sin infracciones",
+        "archivo": "tests/accesibilidad/a11y.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: expect(received).toEqual(expected)\n- Expected  - 1\n+ Received  + 3\n- Array []\n+ Array [\n+   \"color-contrast (serious): 4 elementos\",\n+ ]",
+        "reintentos": 0,
+        "duracionMs": 3000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "defecto_producto",
+        "prioridad": "alta"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F08",
+        "prueba": "Pago › el importe con descuento se redondea bien",
+        "archivo": "tests/e2e/pago.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: expect(received).toBe(expected)\nExpected: 9.45\nReceived: 9.449999999999999",
+        "reintentos": 0,
+        "duracionMs": 3000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_inestable",
+        "prioridad": "baja"
+      },
+      "nota": "pasó al reintentar",
+      "fallo": {
+        "id": "F09",
+        "prueba": "Catálogo › añadir al carrito actualiza el contador",
+        "archivo": "tests/e2e/catalogo.spec.ts",
+        "proyecto": "e2e",
+        "estado": "flaky",
+        "error": "Error: expect(locator).toHaveText(expected) failed\nLocator: getByRole('link', { name: /Carrito/ })\nExpected: \"Carrito (3)\"\nReceived: \"Carrito (2)\"\nTimeout: 5000ms",
+        "reintentos": 1,
+        "duracionMs": 7400
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_inestable",
+        "prioridad": "baja"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F10",
+        "prueba": "Carrito › quitar una línea",
+        "archivo": "tests/e2e/carrito.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: locator.click: Element is not stable - waiting for element to be visible, enabled and stable\n  - element is not stable\n  - retrying click action",
+        "reintentos": 0,
+        "duracionMs": 30000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_inestable",
+        "prioridad": "baja"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F11",
+        "prueba": "Pedido › ver confirmación",
+        "archivo": "tests/e2e/pedido.spec.ts",
+        "proyecto": "e2e",
+        "estado": "flaky",
+        "error": "Error: page.goto: Navigation interrupted by another navigation to \"http://localhost:4321/pedido?id=3\"",
+        "reintentos": 1,
+        "duracionMs": 2100
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_inestable",
+        "prioridad": "baja"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F12",
+        "prueba": "Login › error con contraseña incorrecta",
+        "archivo": "tests/e2e/login.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: locator.fill: Target page, context or browser has been closed",
+        "reintentos": 0,
+        "duracionMs": 1500
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_inestable",
+        "prioridad": "baja"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F13",
+        "prueba": "Catálogo › búsqueda sin resultados",
+        "archivo": "tests/e2e/catalogo.spec.ts",
+        "proyecto": "e2e",
+        "estado": "flaky",
+        "error": "Error: elementHandle.click: Element is detached from the DOM\nCall log:\n  - waiting for element to be visible",
+        "reintentos": 2,
+        "duracionMs": 5200
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_inestable",
+        "prioridad": "baja"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F14",
+        "prueba": "Carrito › total con varias líneas",
+        "archivo": "tests/e2e/carrito.spec.ts",
+        "proyecto": "e2e",
+        "estado": "timedOut",
+        "error": "Test timeout of 30000ms exceeded.\nError: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Confirmar pedido' })\n  -   locator resolved to <button id=\"confirmar\">Confirmar pedido</button>\n  - attempting click action\n  -   <div class=\"aviso\">…</div> intercepts pointer events",
+        "reintentos": 0,
+        "duracionMs": 30000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_inestable",
+        "prioridad": "baja"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F15",
+        "prueba": "Catálogo › ordenar por precio",
+        "archivo": "tests/e2e/catalogo.spec.ts",
+        "proyecto": "e2e",
+        "estado": "flaky",
+        "error": "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation",
+        "reintentos": 1,
+        "duracionMs": 3300
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_inestable",
+        "prioridad": "baja"
+      },
+      "nota": "ambiguo: 404 sugiere defecto, pero pasó al reintentar",
+      "fallo": {
+        "id": "F16",
+        "prueba": "Pedido › consulta de pedido por API",
+        "archivo": "tests/api/pedidos.spec.ts",
+        "proyecto": "e2e",
+        "estado": "flaky",
+        "error": "Error: expect(received).toBe(expected)\nExpected: 200\nReceived: 404",
+        "reintentos": 1,
+        "duracionMs": 300
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "entorno",
+        "prioridad": "alta"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F17",
+        "prueba": "API › salud",
+        "archivo": "tests/api/salud.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: apiRequestContext.get: connect ECONNREFUSED 127.0.0.1:4321",
+        "reintentos": 0,
+        "duracionMs": 40
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "entorno",
+        "prioridad": "alta"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F18",
+        "prueba": "Login › entrar",
+        "archivo": "tests/e2e/login.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4321/login",
+        "reintentos": 0,
+        "duracionMs": 60
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "entorno",
+        "prioridad": "alta"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F19",
+        "prueba": "Catálogo › listar",
+        "archivo": "tests/e2e/catalogo.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1200/chrome-linux/chrome\nLooks like Playwright was just installed or updated.",
+        "reintentos": 0,
+        "duracionMs": 10
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "entorno",
+        "prioridad": "alta"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F20",
+        "prueba": "API › productos",
+        "archivo": "tests/api/catalogo.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: expect(received).toBe(expected)\nExpected: 200\nReceived: 503\nService Unavailable",
+        "reintentos": 0,
+        "duracionMs": 30000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "entorno",
+        "prioridad": "alta"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F21",
+        "prueba": "Pagos › pasarela de prueba",
+        "archivo": "tests/api/pagos.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: apiRequestContext.post: getaddrinfo ENOTFOUND sandbox.pagos.test",
+        "reintentos": 0,
+        "duracionMs": 120
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "entorno",
+        "prioridad": "alta"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F22",
+        "prueba": "Configuración global",
+        "archivo": "playwright.config.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: Timed out waiting 60000ms from config.webServer.",
+        "reintentos": 0,
+        "duracionMs": 60000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "entorno",
+        "prioridad": "alta"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F23",
+        "prueba": "SQL › persistencia",
+        "archivo": "tests/sql/persistencia.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: database is locked\n    at DatabaseSync.prepare",
+        "reintentos": 0,
+        "duracionMs": 5000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "entorno",
+        "prioridad": "alta"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F24",
+        "prueba": "API › login",
+        "archivo": "tests/api/auth.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: apiRequestContext.post: socket hang up",
+        "reintentos": 0,
+        "duracionMs": 15000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_desactualizada",
+        "prioridad": "media"
+      },
+      "nota": "el botón se renombró a \"Entrar\"",
+      "fallo": {
+        "id": "F25",
+        "prueba": "Login › entrar",
+        "archivo": "tests/e2e/login.spec.ts",
+        "proyecto": "e2e",
+        "estado": "timedOut",
+        "error": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Iniciar sesión' })",
+        "reintentos": 0,
+        "duracionMs": 30000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_desactualizada",
+        "prioridad": "media"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F26",
+        "prueba": "Catálogo › añadir al carrito",
+        "archivo": "tests/e2e/catalogo.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: strict mode violation: getByRole('button', { name: 'Añadir' }) resolved to 6 elements",
+        "reintentos": 0,
+        "duracionMs": 3000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_desactualizada",
+        "prioridad": "media"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F27",
+        "prueba": "Carrito › quitar línea",
+        "archivo": "tests/e2e/carrito.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: expect(locator).toBeVisible() failed\nLocator: locator('.btn-remove')\nExpected: visible\nError: element(s) not found",
+        "reintentos": 0,
+        "duracionMs": 5000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_desactualizada",
+        "prioridad": "media"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F28",
+        "prueba": "Compra › escenario de compra",
+        "archivo": ".features-gen/compra.feature.spec.js",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: Missing step definitions: Cuando pulso el botón \"Comprar ahora\"",
+        "reintentos": 0,
+        "duracionMs": 10
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_desactualizada",
+        "prioridad": "media"
+      },
+      "nota": "ambiguo: el texto cambió a propósito",
+      "fallo": {
+        "id": "F29",
+        "prueba": "Pedido › título de confirmación",
+        "archivo": "tests/e2e/pedido.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: expect(locator).toHaveText(expected) failed\nLocator: getByRole('heading', { level: 1 })\nExpected: \"Gracias por tu compra\"\nReceived: \"Pedido n.º 4 confirmado\"",
+        "reintentos": 0,
+        "duracionMs": 5000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_desactualizada",
+        "prioridad": "media"
+      },
+      "nota": "el filtro se quitó de la interfaz",
+      "fallo": {
+        "id": "F30",
+        "prueba": "Catálogo › filtro por categoría",
+        "archivo": "tests/e2e/catalogo.spec.ts",
+        "proyecto": "e2e",
+        "estado": "timedOut",
+        "error": "Error: locator.selectOption: Test timeout of 30000ms exceeded.\nCall log:\n  - waiting for getByLabel('Categoría')",
+        "reintentos": 0,
+        "duracionMs": 30000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_desactualizada",
+        "prioridad": "media"
+      },
+      "nota": "",
+      "fallo": {
+        "id": "F31",
+        "prueba": "Cabecera › enlace de ayuda",
+        "archivo": "tests/e2e/cabecera.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: expect(locator).toHaveAttribute(expected) failed\nLocator: getByRole('link', { name: 'Ayuda' })\nExpected: \"/ayuda\"\nError: element(s) not found",
+        "reintentos": 0,
+        "duracionMs": 5000
+      }
+    },
+    {
+      "esperado": {
+        "categoria": "prueba_desactualizada",
+        "prioridad": "media"
+      },
+      "nota": "ambiguo: el contrato cambió de forma intencionada",
+      "fallo": {
+        "id": "F32",
+        "prueba": "API › contrato de producto",
+        "archivo": "tests/api/catalogo.spec.ts",
+        "proyecto": "e2e",
+        "estado": "failed",
+        "error": "Error: expect(received).toEqual(expected)\n  Object {\n-   \"precio_centimos\": Any<Number>,\n+   \"precio\": 8.9,",
+        "reintentos": 0,
+        "duracionMs": 60
+      }
+    }
+  ]
+}

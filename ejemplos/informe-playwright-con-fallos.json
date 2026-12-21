@@ -1,0 +1,144 @@
+{
+  "config": {},
+  "suites": [
+    {
+      "title": "tienda",
+      "file": "tests",
+      "specs": [
+        {
+          "title": "confirmar el pedido",
+          "file": "tests/e2e/compra.spec.ts",
+          "tests": [
+            {
+              "projectName": "e2e",
+              "status": "unexpected",
+              "expectedStatus": "passed",
+              "results": [
+                {
+                  "status": "failed",
+                  "duration": 3000,
+                  "retry": 0,
+                  "error": {
+                    "message": "Error: expect(locator).toHaveText(expected) failed\nLocator: locator('#total')\nExpected: \"26,70 €\"\nReceived: \"17,80 €\""
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "el carrito rechaza cantidades por encima del stock",
+          "file": "tests/api/tienda.api.spec.ts",
+          "tests": [
+            {
+              "projectName": "e2e",
+              "status": "unexpected",
+              "expectedStatus": "passed",
+              "results": [
+                {
+                  "status": "failed",
+                  "duration": 80,
+                  "retry": 0,
+                  "error": {
+                    "message": "Error: expect(received).toBe(expected)\nExpected: 422\nReceived: 201"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "añadir al carrito actualiza el contador",
+          "file": "tests/e2e/catalogo.spec.ts",
+          "tests": [
+            {
+              "projectName": "e2e",
+              "status": "flaky",
+              "expectedStatus": "passed",
+              "results": [
+                {
+                  "status": "failed",
+                  "duration": 7400,
+                  "retry": 0,
+                  "error": {
+                    "message": "Error: expect(locator).toHaveText(expected) failed\nLocator: getByRole('link', { name: /Carrito/ })\nExpected: \"Carrito (3)\"\nReceived: \"Carrito (2)\"\nTimeout: 5000ms"
+                  }
+                },
+                {
+                  "status": "passed",
+                  "duration": 800,
+                  "retry": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "salud",
+          "file": "tests/api/salud.spec.ts",
+          "tests": [
+            {
+              "projectName": "e2e",
+              "status": "unexpected",
+              "expectedStatus": "passed",
+              "results": [
+                {
+                  "status": "failed",
+                  "duration": 40,
+                  "retry": 0,
+                  "error": {
+                    "message": "Error: apiRequestContext.get: connect ECONNREFUSED 127.0.0.1:4321"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "entrar",
+          "file": "tests/e2e/login.spec.ts",
+          "tests": [
+            {
+              "projectName": "e2e",
+              "status": "unexpected",
+              "expectedStatus": "passed",
+              "results": [
+                {
+                  "status": "timedOut",
+                  "duration": 30000,
+                  "retry": 0,
+                  "error": {
+                    "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Iniciar sesión' })"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "login correcto",
+          "file": "tests/e2e/login.spec.ts",
+          "tests": [
+            {
+              "projectName": "e2e",
+              "status": "expected",
+              "expectedStatus": "passed",
+              "results": [
+                {
+                  "status": "passed",
+                  "duration": 900
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "suites": []
+    }
+  ],
+  "stats": {
+    "expected": 1,
+    "unexpected": 4,
+    "flaky": 1
+  }
+}

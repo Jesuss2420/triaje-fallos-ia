@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run format:check
+      - run: npm test
+      - name: Evaluación de la línea base (reglas)
+        run: npm run evaluar
+        env:
+          EVAL_UMBRAL: '0.8'
+      - name: Validar que el flujo de n8n es JSON correcto
+        run: node -e "const w=require('./n8n/flujo-triaje.json'); if(!w.nodes?.length||!w.connections) process.exit(1)"
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: evaluacion
+          path: informes/
